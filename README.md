@@ -16,6 +16,9 @@ An interactive system-design journey from database pages and partitions to shard
 
 A visual guide to load balancers, API gateways, and reverse proxies. [View the source](https://github.com/shahbaaz12/silicon-lanes).
 
+### [The Last Cachebender](https://shahbaaz12.github.io/the-last-cachebender/)
+A journey through caching, from the browser and CDN to application memory, Redis, and database buffers. Learn read and write strategies, expiry, invalidation, and what happens when caches fail. [View the source](https://github.com/shahbaaz12/the-last-cachebender).
+
 ---
 
 Explore the projects above for the live experiences and their source code.
