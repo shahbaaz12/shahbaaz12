@@ -1,28 +1,21 @@
 # Shahbaaz
 
-I build practical learning experiences around AI and system design.
+I build interactive courses and weekly projects about AI engineering and system design. I share the lessons and source code so you can try the examples and see how they work.
 
-## Public Learning Projects
+## RAG to the Future
 
-### [Weekly AI Learning Lab](https://github.com/shahbaaz12/weekly-ai-learning-lab)
+<a href="https://shahbaaz12.github.io/rag-to-the-future/"><img src="https://shahbaaz12.github.io/rag-to-the-future/assets/rag-to-the-future-logo.png" alt="Explore the RAG to the Future course" width="400"></a>
 
-A weekly record of building, testing, and learning with AI.
+A free, interactive course with 21 hands-on Python lessons. Start with chat models and tool calling, build workflows with LangGraph, and learn to search documents with retrieval-augmented generation (RAG).
 
-### [RAG to the Future](https://shahbaaz12.github.io/rag-to-the-future/)
+**[Start Lesson 1](https://shahbaaz12.github.io/rag-to-the-future/lesson-1.html)** · [Browse the course](https://shahbaaz12.github.io/rag-to-the-future/) · [View source](https://github.com/shahbaaz12/rag-to-the-future)
 
-A free, interactive website with 21 hands-on Python lessons. Start with a chat model and tool calling, then build LangGraph workflows and search your own documents with retrieval-augmented generation (RAG). [View the source](https://github.com/shahbaaz12/rag-to-the-future).
+## AI projects
 
-### [Dungeons & Databases](https://shahbaaz12.github.io/dungeons-and-databases/)
+- **[Weekly AI Learning Lab](https://github.com/shahbaaz12/weekly-ai-learning-lab)** — My weekly record of building, testing, and learning with AI.
 
-An interactive system-design journey from database pages and partitions to sharding, guided by an old wise dragon. [View the source](https://github.com/shahbaaz12/dungeons-and-databases).
+## System design courses
 
-### [Silicon Lanes](https://shahbaaz12.github.io/silicon-lanes/)
-
-A visual guide to load balancers, API gateways, and reverse proxies. [View the source](https://github.com/shahbaaz12/silicon-lanes).
-
-### [The Last Cachebender](https://shahbaaz12.github.io/the-last-cachebender/)
-A journey through caching, from the browser and CDN to application memory, Redis, and database buffers. Learn read and write strategies, expiry, invalidation, and what happens when caches fail. [View the source](https://github.com/shahbaaz12/the-last-cachebender).
-
----
-
-Explore the projects above for the live experiences and their source code.
+- **[Dungeons & Databases](https://shahbaaz12.github.io/dungeons-and-databases/)** — Go from database pages and partitions to sharding, with a wise old dragon as your guide. [View source](https://github.com/shahbaaz12/dungeons-and-databases)
+- **[Silicon Lanes](https://shahbaaz12.github.io/silicon-lanes/)** — Follow a request through reverse proxies, load balancers, and API gateways. [View source](https://github.com/shahbaaz12/silicon-lanes)
+- **[The Last Cachebender](https://shahbaaz12.github.io/the-last-cachebender/)** — Learn how caching works across the browser, CDN, application memory, Redis, and database, including what happens when caches fail. [View source](https://github.com/shahbaaz12/the-last-cachebender)
